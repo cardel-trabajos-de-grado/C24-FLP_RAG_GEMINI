@@ -11,6 +11,7 @@ Servidor de un asistente que responde preguntas y recomienda materiales del curs
 | Año | 2026 |
 | Repositorios del trabajo | [C24-FLP_RAG_GEMINI](https://github.com/cardel-trabajos-de-grado/C24-FLP_RAG_GEMINI) (servidor, corpus y recomendador), [C24-FRONT-CHAT-FLP](https://github.com/cardel-trabajos-de-grado/C24-FRONT-CHAT-FLP) (interfaz web) |
 | Repositorio original | [JuanCa-16/FLP_RAG_GEMINI](https://github.com/JuanCa-16/FLP_RAG_GEMINI) |
+| Versión en línea | https://cardel-trabajos-de-grado.github.io/C24-flp-chat-web/ |
 
 ## De qué trata
 
